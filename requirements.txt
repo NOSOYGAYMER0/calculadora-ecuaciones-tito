@@ -1,0 +1,6 @@
+streamlit>=1.37
+sympy>=1.14
+pytesseract>=0.3.13
+opencv-python>=4.10
+pillow>=10.4
+numpy>=1.26
